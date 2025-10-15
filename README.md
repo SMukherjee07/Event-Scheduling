@@ -51,11 +51,14 @@ README.md explaining roles, setup, and results.
 ---
 
 ## TEAM CONTRIBUTIONS
-
--Natarajan: part B, part D
--Rajesh: testing suites, part D
--Samawita: Part A linked list, part C conflict detection, part D
--Linh: Part A array, part C searching, part D
+-
+ -Natarajan: part B, part D
+ 
+ -Rajesh: testing suites, part D
+ 
+ -Samawita: Part A linked list, part C conflict detection, part D
+ 
+ -Linh: Part A array, part C searching, part D
 
 
 
