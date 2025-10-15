@@ -1,6 +1,9 @@
 
 # Campus Event Scheduling System
 
+<img width="1000" height="714" alt="image" src="https://github.com/user-attachments/assets/13b276ca-03bc-49cf-9ddd-6df78752afd3" />
+
+
 This repository contains a lightweight Python system for managing campus events, including talks, hackathons, concerts, and exams. It is designed to handle event storage, searching, sorting efficiently, and conflict detection as the dataset grows from a handful to millions of events.
 
 ---
@@ -49,7 +52,10 @@ README.md explaining roles, setup, and results.
 
 ## TEAM CONTRIBUTIONS
 
-
+-Natarajan: part B, part D
+-Rajesh: testing suites, part D
+-Samawita: Part A linked list, part C conflict detection, part D
+-Linh: Part A array, part C searching, part D
 
 
 
